@@ -1,0 +1,93 @@
+.CONTENEDOR{
+  border-style:dotted ;
+    background-color: rgb(250, 250, 250);
+    width: 1010px;
+    height: auto;
+    margin: 0 auto;
+
+}
+.TITULO{
+   background-color: rgb(236, 240, 237);
+   width: 1000px;
+   height:200px;
+   margin:0 auto 20px;
+   border-style: dotted;  
+}
+.MENU{
+   background-color: rgb(244, 247, 244);
+   width: 1000px;
+   height: 50px;
+   margin: 0 auto 20px;
+   border-style: dotted;
+}
+.lista{
+   list-style: none;
+   margin: 0;
+   padding: 0;
+   justify-content: center;
+   display: flex;
+   height: 400px;
+  
+}
+.lista li{
+   margin: 0;
+
+}
+.lista li a{
+   display: block;
+   padding: 10px 50px;
+   color: rgb(12, 12, 12);
+   text-decoration: none;
+}
+.lista li a:hover{
+   background-color: rgb(252, 252, 252);
+   color: rgb(255, 255, 255);
+}
+.lista li a:active{
+   background-color: rgb(244, 244, 245);
+   color: rgb(247, 247, 247);
+}
+.Bienvenida{
+   background-color: rgb(255, 255, 255);
+   width: 420px;
+   float: left;
+   margin-left: 12px;
+   border-style: dotted;
+}
+.informacio{
+   background-color: rgb(255, 255, 255);
+   width: 540px;
+   float: right;
+   margin-right: 12px;
+  border-style: dotted;
+  position: relative;
+  margin: auto auto 100px;
+}
+.pie{
+   background-color: rgb(245, 247, 244);
+   width: 1000px;
+   height: 75px;
+   clear: both;
+   margin: 1200px auto 20px;
+   border-style: dotted;
+}
+.img{
+   height: 1000px;
+   width: 1000px;
+}
+
+.susti{
+   height: 100px;
+   width: 100px;
+   object-fit: fill;
+}
+.susti{
+   object-fit: fill;
+    width: 420px;
+     height: 500px;
+     border-style: dotted;
+}
+.pieimg{
+   width: 1000px;
+   height: 75px;
+}
